@@ -57,7 +57,7 @@ Get started button
 
 **P.S.** I used a menu item as a get started button.
 
-style.css you can find in SOURCES, you can use it, or write your own styles
+style.css you can find in CSS folder, you can use it, or write your own styles
 
 All the images are in the IMG folder 
 
